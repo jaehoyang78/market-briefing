@@ -83,7 +83,14 @@ def call_gemini(prompt: str) -> dict:
                              "maxOutputTokens": 8192},
     }
     r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=180)
-    r.raise_for_status()
+    if not r.ok:
+        try:
+            err = r.json().get("error", {})
+            reason = ", ".join(d.get("reason", "") for d in err.get("details", []) if d.get("reason"))
+            msg = f"{err.get('status', '')} {reason} {err.get('message', '')}".strip()
+        except ValueError:
+            msg = r.text[:300]
+        raise RuntimeError(f"HTTP {r.status_code} ({model}): {msg}")
     text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M)
     out = json.loads(text)
