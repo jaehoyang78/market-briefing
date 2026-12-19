@@ -1,9 +1,10 @@
-"""수집 데이터 → 방송 대본(Gemini). 실패하면 템플릿 대본으로 대체."""
+"""수집 데이터 → 방송 대본(Groq 무료 → Gemini 순). 모두 실패하면 템플릿 대본으로 대체."""
 from __future__ import annotations
 
 import json
 import os
 import re
+import time
 
 import requests
 
@@ -52,8 +53,55 @@ EDU = """'오늘의 경제공부' 코너(약 2분):
 """
 
 
+def compact_data(data: dict, max_news: int = 20) -> dict:
+    """무료 AI의 토큰 한도에 맞게 원고에 필요한 값만 남긴다(링크·중복 필드 제거)."""
+    def q(r):
+        if r.get("error") or r.get("price") is None:
+            return [r.get("name"), "확인 필요"]
+        return [r.get("name"), round(r["price"], 2), r.get("change_pct")]
+
+    def s(r, cap=False):
+        row = [r.get("name"), r.get("change_pct")]
+        if cap:
+            row.append(r.get("market_cap") and (f"{r['market_cap'] / 1e12:,.0f}조원" if r.get("ticker", "").startswith("KRX")
+                                                else f"${r['market_cap'] / 1e9:,.0f}B"))
+        return row
+
+    def first(rows):
+        return next((r.get("as_of") for r in rows if r.get("as_of")), None)
+
+    news, seen = [], set()
+    for n in data.get("news", []):
+        t = re.sub(r"\s+-\s+[^-]+$", "", n["title"]).strip()
+        if t in seen:
+            continue
+        seen.add(t)
+        news.append(f"{t[:90]} ({n.get('source', '')}, {n.get('published', '')})")
+        if len(news) >= max_news:
+            break
+    return {
+        "작성시각": data["generated_at"],
+        "형식": "지수·매크로·ETF=[이름, 가격, 등락률%], 종목=[이름, 등락률%, 시총]",
+        "지수": {"기준": first(data["indices"]), "출처": "Yahoo Finance", "값": [q(r) for r in data["indices"]]},
+        "금리_환율_원자재_선물": {"기준": first(data["macro"]), "출처": "Yahoo Finance", "값": [q(r) for r in data["macro"]]},
+        "미국_시총상위": [s(r, True) for r in data["top_us"]],
+        "국내_시총상위": [s(r, True) for r in data["top_kr"]],
+        "미국_대형주_상승": [s(r) for r in data["movers_us"]],
+        "미국_대형주_하락": [s(r) for r in data["losers_us"]],
+        "국내_대형주_상승": [s(r) for r in data["movers_kr"]],
+        "국내_대형주_하락": [s(r) for r in data["losers_kr"]],
+        "종목_출처": "TradingView 스캐너",
+        "미국_ETF": [q(r) for r in data["etf_us"]],
+        "국내_ETF": [q(r) for r in data["etf_kr"]],
+        "뉴스_헤드라인(제목만, 출처·시각)": news,
+        "다가오는_일정": [{"날짜": e["date"], "시장": e.get("market"), "내용": e["title"],
+                     "확정": e.get("confirmed"), "출처": e.get("source")} for e in data.get("events", [])],
+    }
+
+
 def build_prompt(data: dict, session: str, topic_candidates: list[str]) -> str:
     s = SESSIONS[session]
+    compact = compact_data(data)
     return f"""{PRINCIPLES}
 {STYLE}
 {EDU}
@@ -62,7 +110,7 @@ def build_prompt(data: dict, session: str, topic_candidates: list[str]) -> str:
 교육 주제 후보: {json.dumps(topic_candidates, ensure_ascii=False)}
 
 DATA(JSON, 이 안의 수치만 사용):
-{json.dumps(data, ensure_ascii=False)}
+{json.dumps(compact, ensure_ascii=False, separators=(',', ':'))}
 
 다음 JSON 형식으로만 답하라:
 {{"title": "회차 제목(20자 내외)",
@@ -91,12 +139,58 @@ def call_gemini(prompt: str) -> dict:
         except ValueError:
             msg = r.text[:300]
         raise RuntimeError(f"HTTP {r.status_code} ({model}): {msg}")
-    text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+    return _parse(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+
+
+def _parse(text: str) -> dict:
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M)
     out = json.loads(text)
     for k in ("title", "summary", "script"):
         if not out.get(k):
-            raise ValueError(f"Gemini 응답에 {k} 없음")
+            raise ValueError(f"AI 응답에 {k} 없음")
+    return out
+
+
+def call_openai_compat(prompt: str, key: str, base: str, model: str) -> dict:
+    """Groq 등 OpenAI 호환 API. 분당 토큰 한도(429)면 안내된 시간만큼 한 번 기다렸다 재시도."""
+    body = {
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.4,
+        "max_completion_tokens": config.LLM_MAX_OUTPUT_TOKENS,
+        "response_format": {"type": "json_object"},
+    }
+    if "gpt-oss" in model:
+        body["reasoning_effort"] = "low"
+    for attempt in range(2):
+        r = requests.post(f"{base.rstrip('/')}/chat/completions", json=body, timeout=180,
+                          headers={"Authorization": f"Bearer {key}"})
+        if r.status_code == 429 and attempt == 0:
+            wait = min(float(r.headers.get("retry-after", 30) or 30), 70)
+            print(f"[info] 한도 대기 {wait:.0f}초")
+            time.sleep(wait)
+            continue
+        break
+    if not r.ok:
+        try:
+            msg = r.json().get("error", {}).get("message", "")
+        except ValueError:
+            msg = r.text[:300]
+        raise RuntimeError(f"HTTP {r.status_code} ({model}): {msg}")
+    j = r.json()
+    if usage := j.get("usage"):
+        print(f"[info] 토큰 입력 {usage.get('prompt_tokens')} / 출력 {usage.get('completion_tokens')}")
+    return _parse(j["choices"][0]["message"]["content"])
+
+
+def providers() -> list[tuple[str, callable]]:
+    """키가 등록된 AI만, 정해진 순서(Groq → Gemini)로."""
+    out = []
+    if key := os.environ.get("GROQ_API_KEY"):
+        model = os.environ.get("GROQ_MODEL") or config.GROQ_MODEL_DEFAULT
+        out.append((f"Groq {model}", lambda p: call_openai_compat(p, key, config.GROQ_BASE_URL, model)))
+    if os.environ.get("GEMINI_API_KEY"):
+        out.append(("Gemini", call_gemini))
     return out
 
 
@@ -137,11 +231,16 @@ def template_script(data: dict, session: str, topic: str) -> dict:
 
 
 def make_script(data: dict, session: str, topic_candidates: list[str], use_llm: bool = True) -> dict:
-    if use_llm and os.environ.get("GEMINI_API_KEY"):
-        try:
-            out = call_gemini(build_prompt(data, session, topic_candidates))
-            out["fallback"] = False
-            return out
-        except Exception as e:  # noqa: BLE001 — 방송은 반드시 나가야 하므로 대체
-            print(f"[warn] Gemini 실패, 템플릿 사용: {e}")
+    if use_llm:
+        prompt = build_prompt(data, session, topic_candidates)
+        for name, call in providers():
+            try:
+                out = call(prompt)
+                out["fallback"] = False
+                out["model"] = name
+                print(f"[info] 대본 작성: {name}")
+                return out
+            except Exception as e:  # noqa: BLE001 — 방송은 반드시 나가야 하므로 다음 수단으로
+                print(f"[warn] {name} 실패: {e}")
+        print("[warn] 사용할 수 있는 AI가 없어 템플릿 대본 사용")
     return template_script(data, session, topic_candidates[0] if topic_candidates else "분산투자")

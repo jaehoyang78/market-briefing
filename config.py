@@ -50,3 +50,6 @@ KEEP_EPISODES = 40          # 사이트에 남길 회차 수
 TTS_VOICE = "ko-KR-SunHiNeural"
 TTS_RATE = "+8%"
 GEMINI_MODEL_DEFAULT = "gemini-flash-latest"
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+GROQ_MODEL_DEFAULT = "openai/gpt-oss-120b"   # Groq 무료: 분당 8K 토큰 → compact_data로 입력을 줄여 맞춤
+LLM_MAX_OUTPUT_TOKENS = 3600
