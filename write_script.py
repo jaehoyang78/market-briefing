@@ -75,7 +75,7 @@ DATA(JSON, 이 안의 수치만 사용):
 
 def call_gemini(prompt: str) -> dict:
     key = os.environ["GEMINI_API_KEY"]
-    model = os.environ.get("GEMINI_MODEL", config.GEMINI_MODEL_DEFAULT)
+    model = os.environ.get("GEMINI_MODEL") or config.GEMINI_MODEL_DEFAULT
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
