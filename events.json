@@ -1,0 +1,12 @@
+[
+  {"date": "2026-12-21", "market": "US", "title": "S&P500 분기 리밸런싱(LNG·ROIV 편입, ARE·MOS 편출)·나스닥100 연간 재구성(ANT·GM·HLT·KMB·MDLN 편입) 적용", "confirmed": true, "source": "Nasdaq 보도자료 2026-12-12, S&P DJI 발표(Yahoo Finance 보도)"},
+  {"date": "2026-12-23", "market": "US", "title": "미국 11월 PCE 물가·3분기 GDP", "confirmed": false, "source": "Thrive in Markets 캘린더 — BEA 공식 일정 미확인"},
+  {"date": "2026-12-24", "market": "US", "title": "미국 증시 단축장 여부", "confirmed": false, "source": "확인 필요"},
+  {"date": "2026-12-25", "market": "US", "title": "미국 증시 휴장(크리스마스)", "confirmed": true, "source": "NYSE 휴장일"},
+  {"date": "2026-12-25", "market": "KR", "title": "국내 증시 휴장(성탄절)", "confirmed": true, "source": "법정 공휴일"},
+  {"date": "2026-12-28", "market": "KR", "title": "12월 결산 배당 받기 위한 최종 매수일(기준일 12월인 종목)", "confirmed": false, "source": "블로그 정리 — KRX·종목 공시 확인 필요"},
+  {"date": "2026-12-29", "market": "KR", "title": "배당락일(기준일 12월인 종목)", "confirmed": false, "source": "블로그 정리 — 확인 필요"},
+  {"date": "2026-12-30", "market": "KR", "title": "국내 증시 올해 마지막 거래일", "confirmed": false, "source": "블로그 정리 — KRX 공지 확인 필요"},
+  {"date": "2026-12-31", "market": "KR", "title": "KRX 연말 휴장", "confirmed": false, "source": "매년 관행 — KRX 공지 확인 필요"},
+  {"date": "2027-01-01", "market": "ALL", "title": "신정 — 한국·미국 증시 휴장", "confirmed": true, "source": "공휴일"}
+]

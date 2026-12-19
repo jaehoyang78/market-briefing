@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>장전 마켓 브리핑</title>
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="alternate" type="application/rss+xml" title="장전 마켓 브리핑" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>장전 마켓 브리핑</h1>
+  <p class="sub">평일 07:30 미장 마감·국장 프리뷰 · 22:00 국장 마감·미장 프리뷰 · 매회 경제공부</p>
+</header>
+
+<main>
+  <section id="now" class="card">
+    <p class="muted">불러오는 중…</p>
+  </section>
+
+  <section class="card">
+    <h2>화면 꺼도 듣기</h2>
+    <p>팟캐스트 앱(AntennaPod, Pocket Casts 등)에 아래 주소를 추가하면 새 회차가 자동으로 내려받아지고 화면을 꺼도 재생됩니다.</p>
+    <div class="feed"><code id="feedUrl"></code><button id="copyFeed">복사</button></div>
+    <p class="muted small">이 페이지의 플레이어도 잠금화면 컨트롤을 지원하지만, 브라우저에 따라 화면이 꺼지면 멈출 수 있습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>지난 회차</h2>
+    <ul id="list"></ul>
+  </section>
+
+  <p class="disclaimer">자동 생성된 개인용 리서치 방송입니다. 매수·매도 권유가 아니며 수치는 지연 시세일 수 있습니다. 판단 전 원 출처를 확인하세요.</p>
+</main>
+
+<template id="epTpl">
+  <article>
+    <p class="label"></p>
+    <h2 class="title"></h2>
+    <audio controls preload="none"></audio>
+    <p class="speed">재생 속도
+      <button data-r="1">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button>
+    </p>
+    <h3>핵심 요약</h3><ol class="summary"></ol>
+    <div class="cp-wrap"><h3>오늘의 체크포인트·시나리오</h3><ul class="checkpoints"></ul></div>
+    <p class="edu"></p>
+    <details class="data"><summary>시세 데이터 표</summary><div class="tables"></div></details>
+    <details><summary>방송 원고 전문</summary><div class="script"></div></details>
+    <details><summary>뉴스 출처(헤드라인)</summary><ul class="news"></ul></details>
+    <p class="muted small gen"></p>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
