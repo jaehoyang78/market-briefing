@@ -1,0 +1,40 @@
+:root {
+  --bg: #f6f7f9; --card: #fff; --text: #111827; --muted: #6b7280; --line: #e5e7eb;
+  --accent: #2563eb; --up: #dc2626; --down: #2563eb;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b1120; --card: #111827; --text: #e5e7eb; --muted: #9ca3af; --line: #1f2937;
+          --accent: #60a5fa; --up: #f87171; --down: #60a5fa; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+header { padding: 20px 16px 4px; max-width: 760px; margin: auto; }
+h1 { font-size: 22px; margin: 0; }
+.sub, .muted { color: var(--muted); }
+.small { font-size: 13px; }
+main { max-width: 760px; margin: auto; padding: 8px 12px 40px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0; }
+h2 { font-size: 18px; margin: 4px 0 10px; }
+h3 { font-size: 15px; margin: 16px 0 6px; }
+.label { margin: 0; color: var(--accent); font-weight: 600; font-size: 13px; }
+audio { width: 100%; margin: 6px 0; }
+.speed button, .feed button { border: 1px solid var(--line); background: transparent; color: var(--text);
+  border-radius: 8px; padding: 4px 10px; margin-left: 4px; font: inherit; font-size: 13px; }
+.speed { font-size: 13px; color: var(--muted); margin: 0; }
+ol, ul { padding-left: 20px; margin: 4px 0; }
+li { margin: 4px 0; }
+.edu { background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: 10px; padding: 10px 12px; }
+details { border-top: 1px solid var(--line); padding: 10px 0 2px; margin-top: 10px; }
+summary { cursor: pointer; font-weight: 600; }
+.script { white-space: pre-wrap; font-size: 15px; }
+.feed { display: flex; gap: 8px; align-items: center; }
+.feed code { flex: 1; overflow-x: auto; white-space: nowrap; font-size: 12px; padding: 8px;
+  background: var(--bg); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 14px; font-variant-numeric: tabular-nums; }
+th, td { padding: 5px 4px; border-bottom: 1px solid var(--line); text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+caption { text-align: left; font-weight: 600; padding: 6px 0; }
+.up { color: var(--up); } .down { color: var(--down); }
+#list li a { color: var(--text); }
+.disclaimer { color: var(--muted); font-size: 12px; text-align: center; margin-top: 24px; }
