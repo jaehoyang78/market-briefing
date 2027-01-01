@@ -1,0 +1,1052 @@
+{
+ "script": {
+  "title": "아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,265.6, 마이너스 0.9퍼센트.",
+   "코스피 5,177.8, 마이너스 1.2퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "edu_topic": "EPS와 가이던스: 실적이 좋아도 주가가 빠지는 이유",
+  "checkpoints": [],
+  "script": "안녕하세요. 2027-01-02 아침 7시 반 브리핑입니다. 오늘은 자동 요약 모드로 핵심 수치만 전해 드립니다. 출처는 야후 파이낸스와 트레이딩뷰입니다.\n\n주요 지수입니다. S&P500 7,265.6, 마이너스 0.9퍼센트. 나스닥 종합 24,493.2, 마이너스 1.0퍼센트. 나스닥100 27,264.4, 마이너스 1.1퍼센트. 다우 49,520.8, 마이너스 0.9퍼센트. 필라델피아 반도체 9,339.9, 마이너스 1.6퍼센트. VIX(변동성) 17.7, 플러스 5.2퍼센트. 코스피 5,177.8, 마이너스 1.2퍼센트. 코스닥 779.1, 플러스 2.3퍼센트.\n\n금리, 환율, 원자재입니다. 미 10년물 금리(%) 5.2, 플러스 2.9퍼센트. 원/달러 환율 1,326.8, 마이너스 0.5퍼센트. 달러 인덱스 107.4, 플러스 0.4퍼센트. WTI 유가 80.6, 플러스 5.6퍼센트. 금 선물 3,588.9, 플러스 1.6퍼센트. 비트코인 48,985.1, 마이너스 0.7퍼센트. S&P500 선물 7,306.0, 마이너스 1.2퍼센트. 나스닥100 선물 27,471.0, 마이너스 1.2퍼센트.\n\n미국 대형주 상승 상위는 Freeport-McMoRan, Inc. 플러스 12.5퍼센트, Southern Copper Corporation 플러스 4.5퍼센트, Teck Resources Ltd 플러스 4.3퍼센트, Strategy Inc 플러스 2.7퍼센트입니다.\n\n국내 대형주 상승 상위는 Sam Chun Dang Pharm. Co., Ltd. 플러스 12.0퍼센트, Pan Ocean Co., Ltd. 플러스 10.1퍼센트, Ecopro BM Co., Ltd. 플러스 10.0퍼센트, HYBE Co., Ltd. 플러스 8.9퍼센트입니다.\n\n오늘의 경제공부 주제는 EPS와 가이던스: 실적이 좋아도 주가가 빠지는 이유입니다. 오늘은 자동 요약 모드라 자세한 설명은 다음 회차에 이어가겠습니다.\n\n이 방송은 투자 권유가 아니며, 최종 판단은 직접 확인한 정보로 하시기 바랍니다. 감사합니다.",
+  "fallback": true
+ },
+ "data": {
+  "generated_at": "2027-01-02 05:17 KST",
+  "indices": [
+   {
+    "symbol": "^GSPC",
+    "price": 7265.61,
+    "prev_close": 7331.4399,
+    "change_pct": -0.9,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:30 KST",
+    "source": "Yahoo Finance",
+    "name": "S&P500"
+   },
+   {
+    "symbol": "^IXIC",
+    "price": 24493.168,
+    "prev_close": 24729.8203,
+    "change_pct": -0.96,
+    "currency": "USD",
+    "as_of": "2027-01-01 07:15 KST",
+    "source": "Yahoo Finance",
+    "name": "나스닥 종합"
+   },
+   {
+    "symbol": "^NDX",
+    "price": 27264.361,
+    "prev_close": 27555.1797,
+    "change_pct": -1.06,
+    "currency": "USD",
+    "as_of": "2027-01-01 07:15 KST",
+    "source": "Yahoo Finance",
+    "name": "나스닥100"
+   },
+   {
+    "symbol": "^DJI",
+    "price": 49520.78,
+    "prev_close": 49962.5117,
+    "change_pct": -0.88,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:30 KST",
+    "source": "Yahoo Finance",
+    "name": "다우"
+   },
+   {
+    "symbol": "^SOX",
+    "price": 9339.921,
+    "prev_close": 9491.3496,
+    "change_pct": -1.6,
+    "currency": "USD",
+    "as_of": "2027-01-01 07:15 KST",
+    "source": "Yahoo Finance",
+    "name": "필라델피아 반도체"
+   },
+   {
+    "symbol": "^VIX",
+    "price": 17.69,
+    "prev_close": 16.82,
+    "change_pct": 5.17,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:15 KST",
+    "source": "Yahoo Finance",
+    "name": "VIX(변동성)"
+   },
+   {
+    "symbol": "^KS11",
+    "price": 5177.8,
+    "prev_close": 5238.4399,
+    "change_pct": -1.16,
+    "currency": "KRW",
+    "as_of": "2026-12-30 20:05 KST",
+    "source": "Yahoo Finance",
+    "name": "코스피"
+   },
+   {
+    "symbol": "^KQ11",
+    "price": 779.11,
+    "prev_close": 761.8,
+    "change_pct": 2.27,
+    "currency": "KRW",
+    "as_of": "2026-12-30 20:05 KST",
+    "source": "Yahoo Finance",
+    "name": "코스닥"
+   }
+  ],
+  "macro": [
+   {
+    "symbol": "^TNX",
+    "price": 5.2,
+    "prev_close": 5.056,
+    "change_pct": 2.85,
+    "currency": "USD",
+    "as_of": "2027-01-01 04:59 KST",
+    "source": "Yahoo Finance",
+    "name": "미 10년물 금리(%)"
+   },
+   {
+    "symbol": "KRW=X",
+    "price": 1326.8,
+    "prev_close": 1333.61,
+    "change_pct": -0.51,
+    "currency": "KRW",
+    "as_of": "2027-01-01 19:30 KST",
+    "source": "Yahoo Finance",
+    "name": "원/달러 환율"
+   },
+   {
+    "symbol": "DX-Y.NYB",
+    "price": 107.447,
+    "prev_close": 107.0,
+    "change_pct": 0.42,
+    "currency": "USD",
+    "as_of": "2027-01-01 08:00 KST",
+    "source": "Yahoo Finance",
+    "name": "달러 인덱스"
+   },
+   {
+    "symbol": "CL=F",
+    "price": 80.64,
+    "prev_close": 76.36,
+    "change_pct": 5.61,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:59 KST",
+    "source": "Yahoo Finance",
+    "name": "WTI 유가"
+   },
+   {
+    "symbol": "GC=F",
+    "price": 3588.9,
+    "prev_close": 3533.6001,
+    "change_pct": 1.56,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:59 KST",
+    "source": "Yahoo Finance",
+    "name": "금 선물"
+   },
+   {
+    "symbol": "BTC-USD",
+    "price": 48985.05,
+    "prev_close": 49323.1875,
+    "change_pct": -0.69,
+    "currency": "USD",
+    "as_of": "2027-01-02 05:17 KST",
+    "source": "Yahoo Finance",
+    "name": "비트코인"
+   },
+   {
+    "symbol": "ES=F",
+    "price": 7306.0,
+    "prev_close": 7391.5,
+    "change_pct": -1.16,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:59 KST",
+    "source": "Yahoo Finance",
+    "name": "S&P500 선물"
+   },
+   {
+    "symbol": "NQ=F",
+    "price": 27471.0,
+    "prev_close": 27819.25,
+    "change_pct": -1.25,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:59 KST",
+    "source": "Yahoo Finance",
+    "name": "나스닥100 선물"
+   }
+  ],
+  "top_us": [
+   {
+    "ticker": "NASDAQ:AAPL",
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "price": 337.33,
+    "change_pct": -0.78,
+    "market_cap": 4902140637698,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:GOOG",
+    "symbol": "GOOG",
+    "name": "Alphabet Inc.",
+    "price": 277.68,
+    "change_pct": -0.26,
+    "market_cap": 3417987319519,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:MSFT",
+    "symbol": "MSFT",
+    "name": "Microsoft Corporation",
+    "price": 457.31,
+    "change_pct": -1.05,
+    "market_cap": 3396072913637,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:NVDA",
+    "symbol": "NVDA",
+    "name": "NVIDIA Corporation",
+    "price": 134.85,
+    "change_pct": -1.33,
+    "market_cap": 3236400146484,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:AMZN",
+    "symbol": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "price": 270.02,
+    "change_pct": -0.67,
+    "market_cap": 2919763321692,
+    "sector": "Retail Trade",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:SPCX",
+    "symbol": "SPCX",
+    "name": "Space Exploration Technologies Corp",
+    "price": 152.34,
+    "change_pct": 0.89,
+    "market_cap": 2068939164864,
+    "sector": "Communications",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:ANT",
+    "symbol": "ANT",
+    "name": "Anthropic, PBC Class A",
+    "price": 144.7,
+    "change_pct": -5.65,
+    "market_cap": 1934153097689,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:AVGO",
+    "symbol": "AVGO",
+    "name": "Broadcom Inc.",
+    "price": 386.85,
+    "change_pct": -1.74,
+    "market_cap": 1850681362402,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:META",
+    "symbol": "META",
+    "name": "Meta Platforms, Inc.",
+    "price": 703.13,
+    "change_pct": -0.29,
+    "market_cap": 1797369784759,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:TSLA",
+    "symbol": "TSLA",
+    "name": "Tesla, Inc.",
+    "price": 389.99,
+    "change_pct": 0.63,
+    "market_cap": 1541536075908,
+    "sector": "Consumer Durables",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "top_kr": [
+   {
+    "ticker": "KRX:005930",
+    "symbol": "005930",
+    "name": "Samsung Electronics Co., Ltd.",
+    "price": 176100,
+    "change_pct": -2.76,
+    "market_cap": 1128676440100098,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:000660",
+    "symbol": "000660",
+    "name": "SK hynix Inc.",
+    "price": 1124000,
+    "change_pct": -2.85,
+    "market_cap": 792613599121094,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:402340",
+    "symbol": "402340",
+    "name": "SK Square Co., Ltd.",
+    "price": 684000,
+    "change_pct": -3.25,
+    "market_cap": 90043147705078,
+    "sector": "Finance",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:373220",
+    "symbol": "373220",
+    "name": "LG Energy Solution Ltd.",
+    "price": 367000,
+    "change_pct": 3.53,
+    "market_cap": 85878000000000,
+    "sector": "Producer Manufacturing",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:207940",
+    "symbol": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
+    "price": 1591000,
+    "change_pct": 8.45,
+    "market_cap": 77260467342377,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:005380",
+    "symbol": "005380",
+    "name": "Hyundai Motor Company",
+    "price": 317500,
+    "change_pct": -0.16,
+    "market_cap": 72779045441294,
+    "sector": "Consumer Durables",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:009150",
+    "symbol": "009150",
+    "name": "Samsung Electro-Mechanics Co., Ltd",
+    "price": 888000,
+    "change_pct": -3.58,
+    "market_cap": 63667840692401,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:068270",
+    "symbol": "068270",
+    "name": "Celltrion, Inc.",
+    "price": 232500,
+    "change_pct": 3.56,
+    "market_cap": 51360735054016,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:032830",
+    "symbol": "032830",
+    "name": "Samsung Life Insurance Co., Ltd.",
+    "price": 270000,
+    "change_pct": -1.64,
+    "market_cap": 48485191497803,
+    "sector": "Finance",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:105560",
+    "symbol": "105560",
+    "name": "KB Financial Group Inc.",
+    "price": 142400,
+    "change_pct": -1.66,
+    "market_cap": 48042569384766,
+    "sector": "Finance",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "movers_us": [
+   {
+    "ticker": "NYSE:FCX",
+    "symbol": "FCX",
+    "name": "Freeport-McMoRan, Inc.",
+    "price": 56.3,
+    "change_pct": 12.53,
+    "market_cap": 80786897685,
+    "sector": "Non-Energy Minerals",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:SCCO",
+    "symbol": "SCCO",
+    "name": "Southern Copper Corporation",
+    "price": 145.92,
+    "change_pct": 4.53,
+    "market_cap": 124512561875,
+    "sector": "Non-Energy Minerals",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:TECK",
+    "symbol": "TECK",
+    "name": "Teck Resources Ltd",
+    "price": 50.43,
+    "change_pct": 4.35,
+    "market_cap": 24750628148.9747,
+    "sector": "Non-Energy Minerals",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:MSTR",
+    "symbol": "MSTR",
+    "name": "Strategy Inc",
+    "price": 64.1,
+    "change_pct": 2.69,
+    "market_cap": 27072913541,
+    "sector": "Finance",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:RBRK",
+    "symbol": "RBRK",
+    "name": "Rubrik, Inc.",
+    "price": 167.97,
+    "change_pct": 2.03,
+    "market_cap": 35141497707,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:SNOW",
+    "symbol": "SNOW",
+    "name": "Snowflake Inc.",
+    "price": 312.8,
+    "change_pct": 1.93,
+    "market_cap": 111419359470,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:ADM",
+    "symbol": "ADM",
+    "name": "Archer-Daniels-Midland Company",
+    "price": 62.85,
+    "change_pct": 1.34,
+    "market_cap": 29911520331,
+    "sector": "Process Industries",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:CVX",
+    "symbol": "CVX",
+    "name": "Chevron Corporation",
+    "price": 215.87,
+    "change_pct": 1.29,
+    "market_cap": 424275557857,
+    "sector": "Energy Minerals",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "losers_us": [
+   {
+    "ticker": "NASDAQ:ANT",
+    "symbol": "ANT",
+    "name": "Anthropic, PBC Class A",
+    "price": 144.7,
+    "change_pct": -5.65,
+    "market_cap": 1934153097689,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:UAL",
+    "symbol": "UAL",
+    "name": "United Airlines Holdings, Inc.",
+    "price": 105.31,
+    "change_pct": -4.21,
+    "market_cap": 34214626224,
+    "sector": "Transportation",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NASDAQ:CRWV",
+    "symbol": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "price": 51.57,
+    "change_pct": -4.18,
+    "market_cap": 29040392656,
+    "sector": "Technology Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:CARR",
+    "symbol": "CARR",
+    "name": "Carrier Global Corporation",
+    "price": 47.41,
+    "change_pct": -4.03,
+    "market_cap": 38788975777,
+    "sector": "Producer Manufacturing",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "NYSE:CCL",
+    "symbol": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "price": 29.02,
+    "change_pct": -4.0,
+    "market_cap": 38741700611,
+    "sector": "Consumer Services",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "movers_kr": [
+   {
+    "ticker": "KRX:000250",
+    "symbol": "000250",
+    "name": "Sam Chun Dang Pharm. Co., Ltd.",
+    "price": 261000,
+    "change_pct": 12.02,
+    "market_cap": 6070200450897,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:028670",
+    "symbol": "028670",
+    "name": "Pan Ocean Co., Ltd.",
+    "price": 5870,
+    "change_pct": 10.13,
+    "market_cap": 3137923076782,
+    "sector": "Transportation",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:247540",
+    "symbol": "247540",
+    "name": "Ecopro BM Co., Ltd.",
+    "price": 114800,
+    "change_pct": 9.96,
+    "market_cap": 12359317620850,
+    "sector": "Producer Manufacturing",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:352820",
+    "symbol": "352820",
+    "name": "HYBE Co., Ltd.",
+    "price": 191700,
+    "change_pct": 8.86,
+    "market_cap": 8241537260056,
+    "sector": "Commercial Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:207940",
+    "symbol": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
+    "price": 1591000,
+    "change_pct": 8.45,
+    "market_cap": 77260467342377,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:0126Z0",
+    "symbol": "0126Z0",
+    "name": "Samsung Epis Holdings Co., Ltd.",
+    "price": 490000,
+    "change_pct": 7.93,
+    "market_cap": 12170098171234,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:086520",
+    "symbol": "086520",
+    "name": "Ecopro Co., Ltd.",
+    "price": 79000,
+    "change_pct": 7.34,
+    "market_cap": 10616262680054,
+    "sector": "Process Industries",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:047050",
+    "symbol": "047050",
+    "name": "POSCO INTERNATIONAL Corporation",
+    "price": 58000,
+    "change_pct": 5.65,
+    "market_cap": 9885780334473,
+    "sector": "Producer Manufacturing",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "losers_kr": [
+   {
+    "ticker": "KRX:039490",
+    "symbol": "039490",
+    "name": "Kiwoom Securities Co., Ltd",
+    "price": 224000,
+    "change_pct": -6.08,
+    "market_cap": 5676606079102,
+    "sector": "Finance",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:028050",
+    "symbol": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "price": 68100,
+    "change_pct": -4.89,
+    "market_cap": 13347600000000,
+    "sector": "Industrial Services",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:310210",
+    "symbol": "310210",
+    "name": "Voronoi, Inc.",
+    "price": 226000,
+    "change_pct": -3.62,
+    "market_cap": 4244039623260,
+    "sector": "Health Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:009150",
+    "symbol": "009150",
+    "name": "Samsung Electro-Mechanics Co., Ltd",
+    "price": 888000,
+    "change_pct": -3.58,
+    "market_cap": 63667840692401,
+    "sector": "Electronic Technology",
+    "source": "TradingView 스캐너"
+   },
+   {
+    "ticker": "KRX:028260",
+    "symbol": "028260",
+    "name": "SAMSUNG C&T CORP",
+    "price": 299000,
+    "change_pct": -3.55,
+    "market_cap": 46428842965674,
+    "sector": "Industrial Services",
+    "source": "TradingView 스캐너"
+   }
+  ],
+  "etf_us": [
+   {
+    "symbol": "SPY",
+    "price": 723.41,
+    "prev_close": 729.61,
+    "change_pct": -0.85,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "SPDR S&P500"
+   },
+   {
+    "symbol": "QQQ",
+    "price": 662.52,
+    "prev_close": 669.63,
+    "change_pct": -1.06,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "Invesco QQQ"
+   },
+   {
+    "symbol": "VOO",
+    "price": 665.01,
+    "prev_close": 670.86,
+    "change_pct": -0.87,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "Vanguard S&P500"
+   },
+   {
+    "symbol": "VTI",
+    "price": 356.39,
+    "prev_close": 359.52,
+    "change_pct": -0.87,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "Vanguard 미국 전체"
+   },
+   {
+    "symbol": "SMH",
+    "price": 431.04,
+    "prev_close": 437.14,
+    "change_pct": -1.4,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "VanEck 반도체"
+   },
+   {
+    "symbol": "XLE",
+    "price": 62.74,
+    "prev_close": 62.67,
+    "change_pct": 0.11,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "에너지 섹터"
+   },
+   {
+    "symbol": "XLF",
+    "price": 54.9,
+    "prev_close": 55.43,
+    "change_pct": -0.96,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "금융 섹터"
+   },
+   {
+    "symbol": "TLT",
+    "price": 77.79,
+    "prev_close": 79.17,
+    "change_pct": -1.74,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "미 장기국채"
+   },
+   {
+    "symbol": "GLD",
+    "price": 326.88,
+    "prev_close": 322.23,
+    "change_pct": 1.44,
+    "currency": "USD",
+    "as_of": "2027-01-01 06:00 KST",
+    "source": "Yahoo Finance",
+    "name": "금"
+   }
+  ],
+  "etf_kr": [
+   {
+    "symbol": "069500.KS",
+    "price": 79720.0,
+    "prev_close": 81115.0,
+    "change_pct": -1.72,
+    "currency": "KRW",
+    "as_of": "2026-12-30 15:30 KST",
+    "source": "Yahoo Finance",
+    "name": "KODEX 200"
+   },
+   {
+    "symbol": "122630.KS",
+    "price": 53540.0,
+    "prev_close": 55575.0,
+    "change_pct": -3.66,
+    "currency": "KRW",
+    "as_of": "2026-12-30 15:30 KST",
+    "source": "Yahoo Finance",
+    "name": "KODEX 레버리지"
+   },
+   {
+    "symbol": "360750.KS",
+    "price": 24510.0,
+    "prev_close": 24525.0,
+    "change_pct": -0.06,
+    "currency": "KRW",
+    "as_of": "2026-12-30 15:30 KST",
+    "source": "Yahoo Finance",
+    "name": "TIGER 미국S&P500"
+   },
+   {
+    "symbol": "133690.KS",
+    "price": 164560.0,
+    "prev_close": 164450.0,
+    "change_pct": 0.07,
+    "currency": "KRW",
+    "as_of": "2026-12-30 15:30 KST",
+    "source": "Yahoo Finance",
+    "name": "TIGER 미국나스닥100"
+   },
+   {
+    "symbol": "381170.KS",
+    "price": 27405.0,
+    "prev_close": 27570.0,
+    "change_pct": -0.6,
+    "currency": "KRW",
+    "as_of": "2026-12-30 15:30 KST",
+    "source": "Yahoo Finance",
+    "name": "TIGER 미국테크TOP10"
+   }
+  ],
+  "news": [
+   {
+    "title": "'검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합) - 매일경제 마켓",
+    "source": "매일경제 마켓",
+    "published": "01-01 19:41 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKd2tTWGdIcmFDckowZk96ZXFTVVJyUzh5UFEzMDRMUG9NUGFoNXRQVU5vTkRnU2ViNWdkZUVmWFNWVXQ3QlJyZ2dzR2ZCNG9MMHc?oc=5"
+   },
+   {
+    "title": "코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락 - FETV",
+    "source": "FETV",
+    "published": "01-01 08:00 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5"
+   },
+   {
+    "title": "코스피가 외국인의 대규모 매도세와 대형주 하락으로 인해 하락 마감했다. 15일 코스피는 전 거래일보다 121.20(2.36%) 하락한 5010.04로 장을 마감했다. 이날 서울 중구 하나은행 딜링룸에 코스피 지수가 표시돼 있다. 김민수기자 mskim@etnews.com - 전자신문",
+    "source": "전자신문",
+    "published": "01-01 23:01 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMi5A1BVV95cUxQVHBnOGl0ak5TcFhaYzVtR011TUp1bjJKNzZrd2lHWnZiOHNvajVPUlUwVGJKbUkzWUZrc3YzWF9TLUsxM094emNsc0FtU01CbVRhaVBVSEM2VUdsMDhKcWlsWVhiSjJMM0UwTFJpc25Zczl4emdNQnpjZjR5SWdramdhaVVwZEEyWXZpUWwxMnl6MEpyMlpZanZTbjQwU3dWVk12MzNqajNvSmpieS1xcnN1R0dsWTNaQ3l2dUNvWmhfbFU2Sm9GMDY2RmJ2VWc0MVJqdG5NRFJWQ3BHSU8tZlg0QVhkM29HOTFiem1BUkd2REJnMEVvdVhoalZ5YlNWNEVKdS1EM0VaRTJpX3p2ZFZjdkxEZjlJWmRXZnpkWGo4c0Zoc0FnVy1rOTE3c3RHZ1FueG5EczVTRGhmNkdmTDlib2VVX0xoZ2lLZDVjWExackJ2OFNySThrSnloUVk5MGp2OFVxLVJmM3N0N3ZlRkExcjExTHBIdlU5Ykh4dmtIdlZPU2x2OUJYYTlyZF9XYWNsWms3SGtZSkdCTE5KQVB0ZkVYZVRxRS16RnRuVUI1U3RwLWtaZFA0cVoyVi1vcGtKSUFlajNFR0kwOGtQTjJ0bGc1bGpuN3R6U2MwRWE2VmpGSHdCYWdrbkY2RFNRUGUxUW0xM0dnc1RTUXBOdEpJN1hjejhYTVVKZzJ3Y1JsaDFfYzExWWRySDNlQ05VQmo3RE9NVmdvVWlFMURCRDNsRzVjLTFIMXE0U0cxMEhEUk5YVll0bzlOX0JUOWllX1RlemdjZmI3OXhNYWcteTNIY2VOX0RHRE1nUzljQlJKeWIyUHF0Q1g3cldkdHlteTk0a2NLelhZMFhybEtFU2NZUmw1LXNSVGlQRVZhdFdnODlIZEFOZDN0YU5fNEt1NS1sR01XUkVNS0J2Z0c3MTBqMkxUMDNUWkw1czAzLVFJM3dzMmdZUHBTYXdKc0RKaV9mc0RnNjRfajFtNEVoM09veUxXOEJSRTdOYTlRc3BvWm5JUW5pc1J1VTJ6Uk83eGFyUGplN256cEwySTh5QnJsRWV3M3pfdE9qeVp6QjJxY240RS1oSjZET0NmMmIxM2FLR1gzdjYwbWk2aUI5b1o0UHZ6U2E3SXdsVjVNOTktSEdQMEpKanFYUEJBM3JpQW91TDNHdUtNVUZXanFlQkp5ZWt4Tjh5WVFYejV0eHdTYlNfTUZHRlB0V1dobXdzUlhVblJ2LXE1eW5Ga2VDWXhQbVNKZjkxbC03d0hXeHcydWJwMDlfSkFlYmIwdHg2X1RNemY4SUIwV2wzR2tvQnFBM3M0OHVKckV0TWhTWWFfM09nOThnVEFyTHpEUy1TRmlvSGRJMkNRSEdUQlVwTmU3TnFlOGw3QVlfTzIzNUU3REYtYlF3RHRuNmljVkJpRXBqaEIxOWwwbjRjTzY3MHlpWVZrU0JyaWp5MDUtM2xsWHBUR3FsUDhZNjJxRTNyODZSZE43dHJYUWtwMEVjNGoycUN0Qk9MMzhwakE0aU1zU29SUFBBT0JLWnBuMVpRd3VKRDlPbGsxanFHWGNuUVRQV2hBaWFOSUZnQnVQN3lJLUNIajRZVGNOR3NDeTFjWDNvLWZWbHZ1RFlVOVppMmxhbGpjejY3TnZkWE1tNFdlazZEVGg3a3dMbkNvajNvLWR2V3NUUE8xOURwWUdQWE9UQUF1WVFXR2I3NklfY3NiWHZSdFRaTjNQaGt1dVJCem5Xc0JXaVZNMS1YWDFDV0dYNkJmTWxhSDBxUG5UakxWeHdWVVR3WkoxSWR5QU0xelFwa0E2MFJtR3JiV1hSbG1rQXVKVWZNV1dlVWQtVFJSV0M4S3RaYzh2cFN6T2FHWTh2TTJGN1JYak9jbkdtcUtmU0Z6TjhtMFdNZ2xLQWNick42T0V6MkQyOWhILTViWk9Jang5am1mel9TLTlfZ3lhUGRjNWZoMUNjWlFEcXlGRUMxbXpWNFZyMVE2LWV6N3BpSmVCNjlpVUJqNWM3YjRqNjc0Rmo5VlgyaDA5OU1vNXcySGRhMzg2a1ptWHhXNzgtNVJqOFg4U2VUV0NZWndFTjBIUVlGbms0dXZ5R1k0VTZFNm01TDItRG9xTDIzMVBHNndNM0MtSzVQS1kwZUVNcFpyX0M5bmlwWFBQTi05MDFUUWtTVVY1YUVsaFZtV2dxMjl0UGhYZ3V6cnFRckllMnJFRnlGT0E5M05KWFFPcjBvUXhISy1Lbng3QklMeDktQjUxem9iSW8yZHJpM1RiWi1UMlhmWnA2WGVkVElsR1VUQUFqWU9SZldQdDVXMzFxaDZYTTZ4UFVjWFg5WVYyU2U?oc=5"
+   },
+   {
+    "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
+    "source": "강릉뉴스",
+    "published": "01-01 21:58 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5"
+   },
+   {
+    "title": "AI 유동성 위기에 코스피 5% 급락, 항공·조선 선방 - 네이버페이 머니스토리",
+    "source": "네이버페이 머니스토리",
+    "published": "01-01 05:57 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZRklrOWVLbVZwLWd5SFJPQTE0eVpXRkpmNWdfS290elhRcklXeEtfNndyZk1HUGg1VzkySmMyd1dnQlRaTW9BZEtCY1pfcnJ0MGc?oc=5"
+   },
+   {
+    "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위 - 이뉴스코리아",
+    "source": "이뉴스코리아",
+    "published": "01-01 09:47 KST",
+    "query": "코스피 마감",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QjRKS2Z0UUpiZGExbGJhZ0pUQ1NzVy0xaEpfRGRmR3JvSHpvNlVwR2wxdEtUdGRkOHFsbjJHYWJVRzRSZ0hsTjBoOUMxbjg?oc=5"
+   },
+   {
+    "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓ - 연합뉴스",
+    "source": "연합뉴스",
+    "published": "01-01 06:15 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JWa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5"
+   },
+   {
+    "title": "뉴욕 증시, 나흘 연속 하락 마감 - KBS 뉴스",
+    "source": "KBS 뉴스",
+    "published": "01-01 09:40 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tNjRuS2U4dUpLRHUyRzRFVkhuVmFZSjk2MEJ3Uk1iZzR2TDNoX3FjdlRjb3I2ZlNZbUFDTnNqY0hFTVlpVnpDSkNsQ29fSTNYV0tMbTNWVkswNWc?oc=5"
+   },
+   {
+    "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감 - 전자신문",
+    "source": "전자신문",
+    "published": "01-01 10:29 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rSEU4YjlhZkNmQkNCQUZldUs5UDVEYWhnUlFiMlpXX202T1VMQjhYTXZuYVBkVGRvWUpROWxkbnNCbVJtaklEVV96Nms2QQ?oc=5"
+   },
+   {
+    "title": "[마켓펄스] ‘산타랠리 없었다’···뉴욕증시 2026년 거래 마감 - 투데이신문",
+    "source": "투데이신문",
+    "published": "01-01 12:54 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xWTRVWHN0MlplbUgtZVF1M0FnNFphQllFV0JxYmhtRlkzdTIzakJiREVYeWJNNGtXMld0YThFZEpQcEdyUUdyZnJDeUx0UnJIMS1fY0RveW94QlZyMzBqMGVHNjAyNk1wRnpV0gFvQVVfeXFMTXZ6TjhoaXNfUnhLV1RJa3B6eC1XWlFRNjF1RWNqRl8yWkZFNUdTVExtVzlqdzFUVExkVVFqcnVhMW9yZHdqUVQ3d2J2MnU5T3JGWXNyOVhyeGd1aFlOamRyQ21Ed3ZGSlppSjJ1SGpF?oc=5"
+   },
+   {
+    "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑] - 한국경제",
+    "source": "한국경제",
+    "published": "01-01 07:51 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5"
+   },
+   {
+    "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑] - TradingView",
+    "source": "TradingView",
+    "published": "01-01 07:51 KST",
+    "query": "뉴욕증시 마감",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FV0dBSUFTQ2Y3R3JWMzJJQ3FDR29mSnJpNW9CV2RsYmNnRTktWTRRMGV2ZTdKOGRSUzQ5c2FSc2llRVJQYUJoSXUyNFZlRC0zZUZjaGRYN2N5TF9mN3N2OEN5QnpwMVA4?oc=5"
+   },
+   {
+    "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까 - 부산일보",
+    "source": "부산일보",
+    "published": "01-01 09:36 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5"
+   },
+   {
+    "title": "\"반도체 빼면 이미 순매수\"…2027년 외국인 '사자' 복귀, 언제 본격화될까 - KBC광주방송",
+    "source": "KBC광주방송",
+    "published": "01-01 08:11 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0SDNTOGhtT0Utd0M3V1M4aEkwMTBoVk9nZWtCQjd5RGxFTVhnSmIyZGpIMVo4aDVacDhNZHhwN3VXRGNNNzNtX3ZzbVdmTmhJRk1qMzQ0cmx0SGFNVFFldA?oc=5"
+   },
+   {
+    "title": "[마켓] 2027 코스피 열쇠 쥔 외국인…2분기가 분수령 - 자본시장뉴스",
+    "source": "자본시장뉴스",
+    "published": "01-01 18:00 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ocko5S0NZUEFqQmRVLXVrZjVaYVRmZldndC1GUE8xMzZJUEs1Z3RMMHl4ZGFxWTVubHlsVWpQZ2dmVTdPM3JZTkx6RzV2RGxfZ1ZXTUVSd3pSR1RVVTNDNXJsNlpaTmZL?oc=5"
+   },
+   {
+    "title": "지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤 - 공감신문",
+    "source": "공감신문",
+    "published": "01-01 19:49 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUGNZX2lvM0JMckZFaDJfeVYydGh0VW93Rk1VNTcwemdmSm1FdWV6anNsMUk3dkx0Zl9rdG5CeGxQSXRUUnI5dHJUX2xPLTN6YTZEQnYxTDFkMGJUd1NHZ1BjN3VyR01y?oc=5"
+   },
+   {
+    "title": "외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대 - 산경투데이",
+    "source": "산경투데이",
+    "published": "01-01 15:43 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIdUxXUzZENTktVzBaby1vaWpsaWNOOG50ZXFHSDhBTmhlaGxvWDhDNmt3eWxhT1NfRFE1Zkx1OTluZnp6cVFFTVdNMFZwaHlvbV9HYk5QU2M5czhqR1NNb1VsM0ZHNk40VlprYUpNeE_SAXRBVV95cUxNTmtlVjdDZUljTXZKN1U2QVYzaVNCbTVHN1dYU3pNM0FBc3VkNm1nQnZPc19VU0ZZOGxQWlVBVllUOU9vU1NzSmQ5M2twR1BmMW5YWXZybzBkdGRYcTFuSktXWWMtd3lmRzVKR0lXeThRVWlxdw?oc=5"
+   },
+   {
+    "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·반도체가 승부처 - https://www.moneystorm.kr/",
+    "source": "https://www.moneystorm.kr/",
+    "published": "01-01 10:53 KST",
+    "query": "외국인 순매수 코스피",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRUN2amZTQll5QTBDUGpVUmQ2QVZCUWdFZ0llUFg0SlVMOVJEeVNGUV9BZ0VqODNHUEpqXzFaRVdtZWVNVFA0NzBhUEJ2MEozQnRXeG1tSnh6MjlDTFRaYnFCb0ctYjdQUlVR?oc=5"
+   },
+   {
+    "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam",
+    "source": "AgroLatam",
+    "published": "01-02 01:45 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5"
+   },
+   {
+    "title": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "01-01 06:42 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5"
+   },
+   {
+    "title": "Stock market today - S&P 500, sectors and top movers - Quantisnow",
+    "source": "Quantisnow",
+    "published": "01-01 19:50 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82eElTa2gtTFFUSXE0YjJ2QTBsZjFUWDZGbVRNVjZoMjZBQ3BUX3Bud3N1Q2F2bWs1cE01ay1ZVzN2SWRaMXhtT2xsLWhLR2lnazBpbE1hZ0w?oc=5"
+   },
+   {
+    "title": "U.S. markets are closed Jan. 1, but these exchanges are open - Naples Daily News",
+    "source": "Naples Daily News",
+    "published": "01-01 20:04 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGFKZzNsMjNWQVhSWTVPU3dwVmcza1JaU2l4dUZxdVhCaWFTWW40TFh3VE95RGZoYzMybThReXBjX29hX1daU3dFNFg2YlVIWVZheFg3ZWhvWDlxV2pNLXF5cE84S2l5em83VjF2dXJQd2J2d0VRMFdXcUZ0RjNIem1RQUQtbnV2aVF5R3hncU4wUDJBRXJLbFpicGlVcDItQnc?oc=5"
+   },
+   {
+    "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "01-01 22:40 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNMMi1hc3llWW82eHU0YjQ3cThvZGg1U1JRMW9PbVFQNzVXUU5yQk9KNXpIN3BVbFpPUXRQeWdIcnV2MG5pdzhGRkpHbnJSYTJob3B1RXFRQzV1a05KcEdvQ2JUdTEwQlpWelM1X1VFcHROa3JPbXdNd3pIU3NicFRFdmd0dTV0Q2tZa1IwLXAtWDlza2QwNDl6R2tFdS1fdnd6b0JEQjZja0QzSUhYN05ITm5yS09LUFItVzNn?oc=5"
+   },
+   {
+    "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today - Kiplinger",
+    "source": "Kiplinger",
+    "published": "01-01 06:09 KST",
+    "query": "stock market today",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFZPT2hVcHFkNi1RU0xfUU5EM0Y2aV9XeWV3ZlNSWlVTWFVyNHJlcUNFM2ZBQXRtU0UxdjdNTUpHdmp2XzlFcmdvZ0hCZXlnNWxXM0NtTlF3clBUTFBrQ0hHUF9qZzZ6Q2d3eHVoQmYwQlhROS1XYXM4MUJBV04zUkxsQkZ0bk1zemtiVTFSekZRc3BvTVhSNHllYUl0TU5XemN6bFhOZG14bC1y?oc=5"
+   },
+   {
+    "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - Forex.com",
+    "source": "Forex.com",
+    "published": "01-01 22:37 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1FzZ0lCeXd4RnFfeDFOMFdQVUIzY2NySm4tT2VKQV9VSjFOLWNlNGswTkJGWTBnQU1TUkV4NHEyYlpmOUtYZEhZWmkzRS1yQ0ZqV1ZZRVRMT2cxbXRoaU94MHNLckV6LUFjMGswTkEtV0Y2TW9NZ1gxa1ZtX2pUSjJPTXBJR0VNTi1kcGNSS0NDd09ibGpYVlhvcG4yTTR4bEhZZUswVzM3QTNnMThfcA?oc=5"
+   },
+   {
+    "title": "The Fed Minutes Buried The Real Warning For High-Yield Investors - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "published": "01-01 23:15 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX0dxWEFqVnU2ZHl5Q2JvNXRBTmtUSF9mdGFwQkJwd2JPWkdOTW5VZzNGY2lWSG5kbEloNXI3cm90bTdfQ3lnSHppYXZ4WDFOTzZaUzRaeklLS3hTOFB6cEVYQU5ZcGt3cjVIbmROeHVfa1ZIalBzV2VSQzBUWE9HNmtsc1ZDNjRjNGI1QjIybXBBb3RqQmg5UHRpajNPUQ?oc=5"
+   },
+   {
+    "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "01-01 06:22 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5"
+   },
+   {
+    "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+    "source": "The Economic Times",
+    "published": "01-01 15:05 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
+   },
+   {
+    "title": "Bill Ackman Warns Fed May Have Made A ‘Mistake’, Says AI Could Break Its Inflation Model - Stocktwits",
+    "source": "Stocktwits",
+    "published": "01-01 18:34 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkhZT2pRY0VmUnFJREMyczdVTW1jUWxNN1ctQ09VYzl3WVBDaFd6UHpGdE52NzNXbVBsNnlNY3lPTkJqNXBIT0FBZmEySXpiVUhLcXFkVjNNUzJ1NHZodmpGUVctOFFZNHZJR2hYMkpZQlJwUjlOTERRUkIzVS1NYlNlc2dfQ2gyYUVHb2M0aW5nUmpsSjZqNzFtZ1ZLNkJTVnpkQzBOdlVLTUpObDhfSlRDeEhncDFPTFUzQ0N3UTc?oc=5"
+   },
+   {
+    "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - The Globe and Mail",
+    "source": "The Globe and Mail",
+    "published": "01-02 00:41 KST",
+    "query": "Fed inflation markets",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTC0xZzlyVGMzVkdxTzRTR1UzMDFmZVE4cmFSOUE3aG1hMWlRSm1PVmdZemtfMWxoajFROWpvRFNkSU1rS3NQUHZwV1BuQlFUY1p6cXBNc2VheGljcmNCamxabi1TQ0Q2X1RRM05iR1cxQlQ4U1htWEFoNVFNdURPZjhIZnZaUmZ1bkFDMXpkc3BLR0NWaFdyX0NsMWtqUTlHOVRTYjlOT2RaN0g1ZzhjZEdEX0Y2Vm0ydmhwMkxlb2NxZEtsSGNPaU01ZWZZaUYxV3lzaEZnWVFkMFEzRUFVWnNnVzVJNmY5ZGMwQV9zV3VQOVlSQVFwUnZ0bkc?oc=5"
+   },
+   {
+    "title": "Earnings Calendar for: - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "01-01 19:16 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPck5sZmpETEZYcWpMS0FpYWxtMzNPNFpVMXppTXdQTlJRcWdRU1hHVkFqVE1pRlZmWnRFbU5ieHJhVjBxLWFrUGtUY2JYeWlBN0x6WURPcnJLS3lvY3VTVjNGTzdKMjRISmdZWGxEaGoyMWpRSnFad1BtNHlBb3ZRMEY5YjlZamNQZm1wc0tPanhEUQ?oc=5"
+   },
+   {
+    "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "published": "01-01 23:37 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5"
+   },
+   {
+    "title": "Will AT&T (T) Beat Estimates Again in Its Next Earnings Report? - Zacks Investment Research",
+    "source": "Zacks Investment Research",
+    "published": "01-02 01:30 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDI1amtjS2ZTdWw0M0VHMmdWR3IwaGIwSU1HWVhvSUthNHhyUnE4ZkVyTWlNZHVsRlFqSVNBWmVkUUpwcHM1Z1JZUUtnVC1PVmZnRHdWR001QnhzUFBLT3ZkcFFFRkZicFRycDdSNnNsYXhmVXJTeUthcXlYajR4QVZ2STktWHlJVUN6U2dhYWdYRDdjb2dyMlE4RVlLTkkxenc?oc=5"
+   },
+   {
+    "title": "BE Stock Jumps Premarket Into Earnings Week: Retail Bets On 40% Pop As Wall Street Eyes Strong Q3 Growth - Stocktwits",
+    "source": "Stocktwits",
+    "published": "01-01 21:28 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLWRDNUM2S3JlM0Fad29TYm03cGtwZVI3SmRicHdFam5HblRrdlV0UVI2b0RKUzhfRVJaR0o2Y0RnX1VOcFJNOUlUeW1fdGE2OGl5QW5xREg3V1g3dDVaaDFIWWZlRy1kU3Rfa21WZVNiTlpUVEFuY0NVVW5fcGlkaGNCbGV3bTc4NG1OVWZRcV80bWpoWURXUEUyd205djcxbk8yZVkxZ2ZaQWhRa2Z4enNRZENaTGJLR19QcW5ldjNJeE5EcDJtamNSWQ?oc=5"
+   },
+   {
+    "title": "Oil-Service Companies Set to Reveal War’s Impact on Earnings - EnergyNow.com",
+    "source": "EnergyNow.com",
+    "published": "01-01 17:08 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUZrRFg2d1hqVHZnX0Fvc0RXSHNWMVhiTTVWbG5NaThrcWxoOF90VHV2TlVEaWtBUFhJVnJlYlVUVnZwbWZ1Q0psZDlQNGk5OVdkUkd6RWhIdmVINkgxWE9pSHdrRUxzWXRlSndoQmM3dVVHVFpvS2htNDNVTjdfZW1zM2RvUW1GZUs3Ty1vc2E2b0xV?oc=5"
+   },
+   {
+    "title": "Earnings Calendar, Analyst Estimates And Stocks To Watch - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "01-01 07:19 KST",
+    "query": "earnings this week",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlVLSmlNTnFYS3Ewc1RoTVhwMDNFT0FYY0lvcUFuelVqMUNHbi11d0lVN2gybFRwcjRHc0wtRENzN0h6dUVqMlhRUGl2MDdZck5rZV9CYzJBNHNWbEExN1dJMEZHdVZWUXZydmQ4VXIxenphZkI2WFh3NmtXMEVaRGwzS2lDZGpIbFVid3Y4Zzg?oc=5"
+   }
+  ],
+  "events": []
+ }
+}

@@ -1,0 +1,249 @@
+[
+ {
+  "id": "20270102-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "01/02 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,265.6, 마이너스 0.9퍼센트.",
+   "코스피 5,177.8, 마이너스 1.2퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "EPS와 가이던스: 실적이 좋아도 주가가 빠지는 이유",
+  "fallback": true,
+  "audio": "20270102-morning.mp3",
+  "audio_bytes": 971424,
+  "duration_sec": 161,
+  "published_iso": "2027-01-02T05:17:32.745276+09:00",
+  "generated_at": "2027-01-02 05:17 KST"
+ },
+ {
+  "id": "20270101-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "01/01 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,265.6, 마이너스 0.9퍼센트.",
+   "코스피 5,177.8, 마이너스 1.2퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "자사주 매입과 소각의 차이",
+  "fallback": true,
+  "audio": "20270101-morning.mp3",
+  "audio_bytes": 994176,
+  "duration_sec": 165,
+  "published_iso": "2027-01-01T11:32:04.201494+09:00",
+  "generated_at": "2027-01-01 11:32 KST"
+ },
+ {
+  "id": "20261231-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/31 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,331.4, 마이너스 0.8퍼센트.",
+   "코스피 5,177.8, 마이너스 1.2퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "배당 기준일·배당락일과 배당 절차 개선",
+  "fallback": true,
+  "audio": "20261231-morning.mp3",
+  "audio_bytes": 1055376,
+  "duration_sec": 175,
+  "published_iso": "2026-12-31T11:18:55.867144+09:00",
+  "generated_at": "2026-12-31 11:18 KST"
+ },
+ {
+  "id": "20261230-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/30 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,393.4, 마이너스 0.3퍼센트.",
+   "코스피 5,157.4, 플러스 0.4퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "잉여현금흐름(FCF)과 자본배분: 배당·자사주·재투자",
+  "fallback": true,
+  "audio": "20261230-morning.mp3",
+  "audio_bytes": 1114272,
+  "duration_sec": 185,
+  "published_iso": "2026-12-30T11:31:30.653110+09:00",
+  "generated_at": "2026-12-30 11:31 KST"
+ },
+ {
+  "id": "20261229-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/29 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,419.0, 마이너스 0.2퍼센트.",
+   "코스피 5,215.4, 플러스 1.5퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "영업이익률과 마진: 매출보다 마진이 중요한 순간",
+  "fallback": true,
+  "audio": "20261229-morning.mp3",
+  "audio_bytes": 1121616,
+  "duration_sec": 186,
+  "published_iso": "2026-12-29T13:09:45.056766+09:00",
+  "generated_at": "2026-12-29 13:09 KST"
+ },
+ {
+  "id": "20261228-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/28 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,430.9, 플러스 0.7퍼센트.",
+   "코스피 5,162.3, 마이너스 1.6퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "PER·PBR·ROE: 싸다 비싸다를 판단하는 기본 지표",
+  "fallback": true,
+  "audio": "20261228-morning.mp3",
+  "audio_bytes": 1190880,
+  "duration_sec": 198,
+  "published_iso": "2026-12-28T10:58:36.462781+09:00",
+  "generated_at": "2026-12-28 10:58 KST"
+ },
+ {
+  "id": "20261226-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/26 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,430.9, 플러스 0.7퍼센트.",
+   "코스피 5,246.4, 플러스 0.4퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "CPI와 PCE의 차이, 연준이 PCE를 보는 이유",
+  "fallback": true,
+  "audio": "20261226-morning.mp3",
+  "audio_bytes": 1176048,
+  "duration_sec": 196,
+  "published_iso": "2026-12-26T03:55:31.552271+09:00",
+  "generated_at": "2026-12-26 03:55 KST"
+ },
+ {
+  "id": "20261225-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/25 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,430.9, 플러스 0.7퍼센트.",
+   "코스피 5,246.4, 플러스 0.4퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "고용지표(비농업 고용·실업률)가 주식에 미치는 영향",
+  "fallback": true,
+  "audio": "20261225-morning.mp3",
+  "audio_bytes": 1171152,
+  "duration_sec": 195,
+  "published_iso": "2026-12-25T11:15:10.000122+09:00",
+  "generated_at": "2026-12-25 11:15 KST"
+ },
+ {
+  "id": "20261224-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/24 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,378.4, 플러스 0.8퍼센트.",
+   "코스피 5,276.1, 플러스 2.0퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "GDP 읽는 법: 속보치·잠정치·확정치",
+  "fallback": true,
+  "audio": "20261224-morning.mp3",
+  "audio_bytes": 1146528,
+  "duration_sec": 191,
+  "published_iso": "2026-12-24T11:18:30.892929+09:00",
+  "generated_at": "2026-12-24 11:18 KST"
+ },
+ {
+  "id": "20261223-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/23 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,318.1, 마이너스 0.4퍼센트.",
+   "코스피 5,210.6, 마이너스 1.5퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "장단기 금리차와 경기침체 신호",
+  "fallback": true,
+  "audio": "20261223-morning.mp3",
+  "audio_bytes": 1158912,
+  "duration_sec": 193,
+  "published_iso": "2026-12-23T10:59:46.490679+09:00",
+  "generated_at": "2026-12-23 10:59 KST"
+ },
+ {
+  "id": "20261222-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/22 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,349.2, 플러스 0.7퍼센트.",
+   "코스피 5,202.6, 마이너스 1.7퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "연준(FOMC)과 한국은행 금통위: 기준금리 결정이 시장에 전달되는 경로",
+  "fallback": true,
+  "audio": "20261222-morning.mp3",
+  "audio_bytes": 1181808,
+  "duration_sec": 196,
+  "published_iso": "2026-12-22T12:08:09.188895+09:00",
+  "generated_at": "2026-12-22 12:08 KST"
+ },
+ {
+  "id": "20261221-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/21 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,301.3, 플러스 1.5퍼센트.",
+   "코스피 5,198.8, 플러스 0.9퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "금리와 주가: 할인율이 성장주 밸류에이션을 바꾸는 원리",
+  "fallback": true,
+  "audio": "20261221-morning.mp3",
+  "audio_bytes": 1195056,
+  "duration_sec": 199,
+  "published_iso": "2026-12-21T09:59:08.655522+09:00",
+  "generated_at": "2026-12-21 09:59 KST"
+ },
+ {
+  "id": "20261219-morning",
+  "session": "morning",
+  "label": "아침 7시 반 브리핑",
+  "title": "12/19 아침 7시 반 브리핑 (요약 모드)",
+  "summary": [
+   "S&P500 7,301.3, 플러스 1.5퍼센트.",
+   "코스피 5,150.5, 마이너스 0.1퍼센트.",
+   "대본 AI 호출 실패로 템플릿 요약을 사용했습니다."
+  ],
+  "checkpoints": [],
+  "edu_topic": "환율과 외국인 수급: 원/달러가 오르면 외국인은 왜 파는가",
+  "fallback": true,
+  "audio": "20261219-morning.mp3",
+  "audio_bytes": 1188432,
+  "duration_sec": 198,
+  "published_iso": "2026-12-19T17:35:06.472460+09:00",
+  "generated_at": "2026-12-19 17:35 KST"
+ }
+]
